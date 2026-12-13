@@ -1,0 +1,82 @@
+{
+ "today": "10 September 2011",
+ "r_edges": [
+  0.0,
+  18.0,
+  51.0,
+  98.0,
+  170.0,
+  282.0
+ ],
+ "m_edges": [
+  2.9,
+  213.76000000000002,
+  399.77000000000015,
+  765.288,
+  1639.792,
+  177729.62
+ ],
+ "f_bands": [
+  1,
+  2,
+  4,
+  8
+ ],
+ "segments": {
+  "Champions": {
+   "customers": 549,
+   "p": 0.9271402550091075,
+   "S": 3067.8605893909626,
+   "revenue_share": 0.5943927675538189,
+   "median_days": 15.0,
+   "median_orders": 8.0,
+   "median_spend": 2687.67
+  },
+  "Loyal customers": {
+   "customers": 613,
+   "p": 0.7194127243066885,
+   "S": 1034.2844897959183,
+   "revenue_share": 0.16976638729446786,
+   "median_days": 45.0,
+   "median_orders": 3.0,
+   "median_spend": 1050.27
+  },
+  "Potential loyalists": {
+   "customers": 623,
+   "p": 0.5264847512038523,
+   "S": 648.9843597560975,
+   "revenue_share": 0.06627953354641689,
+   "median_days": 63.0,
+   "median_orders": 2.0,
+   "median_spend": 414.87
+  },
+  "New customers": {
+   "customers": 248,
+   "p": 0.4475806451612903,
+   "S": 568.9243243243243,
+   "revenue_share": 0.018977375139808454,
+   "median_days": 24.5,
+   "median_orders": 1.0,
+   "median_spend": 288.505
+  },
+  "At risk": {
+   "customers": 169,
+   "p": 0.6094674556213018,
+   "S": 794.928058252427,
+   "revenue_share": 0.047354312675225683,
+   "median_days": 127.0,
+   "median_orders": 3.0,
+   "median_spend": 953.0600000000001
+  },
+  "Hibernating": {
+   "customers": 1166,
+   "p": 0.36620926243567753,
+   "S": 983.6104918032787,
+   "revenue_share": 0.10322962379026218,
+   "median_days": 176.0,
+   "median_orders": 1.0,
+   "median_spend": 288.55
+  }
+ },
+ "customers": 3368
+}
